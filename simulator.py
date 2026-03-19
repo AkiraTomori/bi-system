@@ -5,7 +5,7 @@ from datetime import datetime
 from google.cloud import pubsub_v1
 
 # Configure Pub/Sub
-PROJECT_ID = 'your-project-id'
+PROJECT_ID = 'cloud-analytics-489716'
 TOPIC_ID = 'website-logs'
 
 publisher = pubsub_v1.PublisherClient()
