@@ -22,7 +22,7 @@ def process_log(cloud_event):
 
     sentiment_score = 0.0
     
-    # 2. Phân tích cảm xúc nếu có feedback [cite: 31, 32]
+    # 2. Phân tích cảm xúc nếu có feedback
     if data.get("feedback"):
         try:
             document = language_v1.Document(
